@@ -11,21 +11,12 @@ Slag was the workshop where the anneal and collet plugins for coding agents were
 
 ## Where everything is now
 
-- Marketplace: [V-Songbird/foundry](https://github.com/V-Songbird/foundry)
+Both plugins are retired and get no updates. The marketplace that listed them is no longer available.
+
 - anneal: [V-Songbird/anneal](https://github.com/V-Songbird/anneal)
 - collet: [V-Songbird/collet](https://github.com/V-Songbird/collet)
 
-In Claude Code, install the plugins with:
-
-```text
-/plugin marketplace add V-Songbird/foundry
-/plugin install anneal@foundry
-/plugin install collet@foundry
-```
-
-For Codex and Antigravity, follow the install section of each plugin's README. Release notes are on each plugin's GitHub releases page.
-
-If you added the `slag` marketplace, remove it and add `foundry` instead. Use Claude Code's plugin manager to remove a marketplace.
+Each README says how to run the last version from a copy. If you added the `slag` marketplace, remove it with Claude Code's plugin manager.
 
 ## The earlier tree
 
